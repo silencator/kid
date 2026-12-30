@@ -29,7 +29,8 @@ Same quality and format as the owner's other channels. Keep the characters and s
 ## Series
 Five seasons, ages 8, 12, 15, 18, 22, about 20 episodes each. The thread: an old leather boot with his own name inside, older than his grandma.
 1. The Goalpost (`goalpost/`). 2. "He's wearing a dead man's shoe." 3. "He just sold the only thing that made him special." 4. "He has ten minutes to become somebody else." 5. "He was finally picked first. That was the trap."
-The name "Nino" was a suggestion, not confirmed by the owner. It is drawn in `street.js` (the tag in the boot).
+**His name is Nino** (confirmed by the owner). It is on the tag inside the boot, drawn in `street.js`.
+Episode 1 is finished and the owner loved it ("insane"): it is the standard, match it or beat it.
 
 ## Work
 - Faces never switch in one frame: use `win()` / `E()` in `film.js`, never `u < x ? 'a' : 'b'`. After joining, run `tools/jumps.py` and look at every hit that is not a fast ball or foot.
