@@ -32,6 +32,8 @@ Five seasons, ages 8, 12, 15, 18, 22, about 20 episodes each. The thread: an old
 The name "Nino" was a suggestion, not confirmed by the owner. It is drawn in `street.js` (the tag in the boot).
 
 ## Work
+- Faces never switch in one frame: use `win()` / `E()` in `film.js`, never `u < x ? 'a' : 'b'`. After joining, run `tools/jumps.py` and look at every hit that is not a fast ball or foot.
+- Small fix after the render: `bash tools/patch.sh "9.267 10.6"` (seconds), then `python3 tools/assemble.py`.
 Start a new episode from a copy of `goalpost/`. `npm install` there, then:
 `python3 tools/sheet.py out/s.jpg .03,.97 1-20` pictures of shots | `python3 tools/slow.py out/s.jpg 52.2 53 .04` slow motion | `bash tools/ck.sh 60` glitch check | `python3 audio/mix.py && bash tools/master.sh` sound | `bash tools/render_final.sh`, `python3 tools/assemble.py`, `python3 tools/jumps.py` final file.
 - `film.js` = all shots. `kid.js` = body and movement. `street.js` = places and props. `assets/models.bin` = the sculpted parts (rebuild: `python py/models.py [names]`, needs numpy, scikit-image, fast-simplification).
