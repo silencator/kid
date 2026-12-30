@@ -1,0 +1,12 @@
+node_modules/
+out/
+stills/
+**/audio/src/
+**/audio/sfx/
+*.wav
+*.mp3
+*.mp4
+__pycache__/
+*.blend
+logs/
+*.npz

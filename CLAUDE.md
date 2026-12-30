@@ -1,0 +1,39 @@
+# "Kid" channel: house rules for every episode
+
+A 3D cartoon series about a chubby street kid who wants to be a footballer. Every episode is about a minute and ends on something that makes people wait for the next one.
+Same quality and format as the owner's other channels. Keep the characters and stories of the channels apart.
+
+## RULE NUMBER ONE (the owner's words)
+"No glitches through ears and hands and stuff please. Whatever makes it AI slop looking, don't do."
+- Nothing goes through anything: hands, arms, sleeves, ears, bodies, ball, rope, props. No arm snaps, no sliding, nothing pops.
+- **The ball only moves when something really touches it**, and it stops on the surface it hits.
+- Before sending: `bash tools/ck.sh 60` (measures every hand, arm, ear, body, foot and ball in every frame), then look at the start and end of every shot (`tools/sheet.py`) and slow motion of every hit, kick, step and jump (`tools/slow.py`). Fix, then render.
+- Look at close-ups at full size too. Only that showed the split shoulders and hips, the skin through the shirt and the lace inside the boot in episode 1.
+
+## How we make them
+- **Never Blender. Do not spend credits** (no paid image, video or voice generation). Everything is code: three.js, one picture per frame, like the Smart repository.
+- Script + voice file = make the finished video and send it. Do not ask again about style. Say the finish time in Swiss time. Speak simple English to the owner.
+- **A lot of shots** (owner): about one every 1.2 s (71 in 84 s in episode 1). Change size all the time: wide, face, hand or foot, from above, behind the ball. The camera never stands still.
+- **It must feel like one film** (owner): plain cuts, no transition effects. The action goes on over the cut (a run in one shot is the kick in the next, never a restart), and the street sound runs on under the cuts.
+- **Loop:** the last shot flies back into the exact first picture.
+- First picture = the whole crazy moment. Sound from second 0. Scripts start with "He".
+- Captions: Montserrat 800, lower case, white with a soft shadow, one yellow word, always low on the screen. No other text.
+- Voice faster with `tools/voice.py`. Quiet Epidemic Sound music about 20 dB under the voice, silent just before the big moment. A sound for every action you see.
+- 1080x1920, 60 fps, 20 Mbps, -14 LUFS.
+
+## Characters (`goalpost/cast.js`, sculpted in `goalpost/py/models.py`)
+- **The kid, FINAL, never change him:** round head, messy black hair, thick brows, big brown eyes, round nose, big ears, chubby cheeks and belly, a gap in his teeth (always the same place), teal shirt too short for his belly with 12 made of white tape, grey shorts, worn dark shoes, a hole at the toe. He says almost nothing.
+- **Everyone else is fitter than him** (owner). Street boys: captain (blond, orange), goalkeeper (curly, green, gloves), glasses (red and white stripes), the small one (yellow, blue sash). Big boys: dark red and black.
+- He gets older over the series but stays a bit heavy: fat but crazy good.
+
+## Series
+Five seasons, ages 8, 12, 15, 18, 22, about 20 episodes each. The thread: an old leather boot with his own name inside, older than his grandma.
+1. The Goalpost (`goalpost/`). 2. "He's wearing a dead man's shoe." 3. "He just sold the only thing that made him special." 4. "He has ten minutes to become somebody else." 5. "He was finally picked first. That was the trap."
+The name "Nino" was a suggestion, not confirmed by the owner. It is drawn in `street.js` (the tag in the boot).
+
+## Work
+Start a new episode from a copy of `goalpost/`. `npm install` there, then:
+`python3 tools/sheet.py out/s.jpg .03,.97 1-20` pictures of shots | `python3 tools/slow.py out/s.jpg 52.2 53 .04` slow motion | `bash tools/ck.sh 60` glitch check | `python3 audio/mix.py && bash tools/master.sh` sound | `bash tools/render_final.sh`, `python3 tools/assemble.py`, `python3 tools/jumps.py` final file.
+- `film.js` = all shots. `kid.js` = body and movement. `street.js` = places and props. `assets/models.bin` = the sculpted parts (rebuild: `python py/models.py [names]`, needs numpy, scikit-image, fast-simplification).
+- Do not edit the js files while the final render runs.
+- The repository is public: never commit voice, music, sound files, signed links or keys. `tools/fetch_sfx.py` gets the sounds from the session log.
