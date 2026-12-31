@@ -32,9 +32,9 @@ export const SPEC = {
   coach: { ...coachBase, hat: coachHat([.050, .046, .042], [.19, .19, .20]) },
   oldc: { ...coachBase, geo: 'coach', shirt: [.17, .10, .055], band: [.13, .075, .04], hair: [.62, .61, .60], brow: [.42, .41, .40], hat: (hi, h, k) => { coachHat([.060, .055, .048], [.66, .65, .64])(hi, h, k); k.whistle.visible = false; k.chest.children.filter((c) => c.geometry && c.geometry.type === 'TubeGeometry').forEach((c) => (c.visible = false)); tear(hi, h, k); } },
   ma: { ...mate, glsl: stripes(0.122, 0.25, 0) }, mb: { ...mate, glsl: stripes(0.114, 0.25, 0), eye: ['#6d8a3c', '#2c3d14'] }, mc: { ...mate, glsl: stripes(0.142, 0.15, 0), glove: 0 },
-  ra: { ...riv, decal: band('#1c2748') }, rb: { ...riv, decal: band('#1c2748') }, rc: { ...riv, decal: band('#1c2748'), eye: ['#5c8fa8', '#22495e'] },
-  big: { ...riv, decal: band('#1c2748'), browT: 1.45, eye: ['#4c2a16', '#241006'], mw: 1.1, shoes: ['black', 'black'] },
-  leo10: { ...leoBase, head: 'leo', vcol: 0, roll: 0, shirt: [.115, .27, .42], sleeve: [.115, .27, .42], slStripe: 0, band: 0, slv: .50, decal: band('#efe9da', .30, .245), shorts: [.05, .07, .13], sockUp: .80, slouch: 1, shoes: ['white', 'white'] },
-  leoc: { ...leoBase, geo: 'leo10', head: 'leo', hd: 1.108, scale: .95, vcol: 0, roll: 0, shirt: [.62, .40, .055], sleeve: [.62, .40, .055], slStripe: 0, band: 0, slv: .50, decal: band('#3f6b4a', .29, .235), shorts: [.10, .16, .27], slouch: 2, sockUp: .78 },
+  ra: { ...riv, decal: band('#1c2748'), round: 1 }, rb: { ...riv, decal: band('#1c2748'), round: 1 }, rc: { ...riv, decal: band('#1c2748'), round: 1, eye: ['#5c8fa8', '#22495e'] },
+  big: { ...riv, decal: band('#1c2748'), round: 1, browT: 1.45, eye: ['#4c2a16', '#241006'], mw: 1.1, shoes: ['black', 'black'] },
+  leo10: { ...leoBase, head: 'leo', vcol: 0, roll: 0, shirt: [.115, .27, .42], sleeve: [.115, .27, .42], slStripe: 0, band: 0, slv: .50, decal: band('#efe9da', .30, .245), round: 1, shorts: [.05, .07, .13], sockUp: .80, slouch: 1, shoes: ['white', 'white'] },
+  leoc: { ...leoBase, geo: 'leo10', head: 'leo', hd: 1.108, scale: .95, vcol: 0, roll: 0, shirt: [.62, .40, .055], sleeve: [.62, .40, .055], slStripe: 0, band: 0, slv: .50, decal: band('#3f6b4a', .29, .235), round: 1, shorts: [.10, .16, .27], slouch: 2, sockUp: .78 },
   doc: { shirt: [.74, .75, .75], sleeve: [.74, .75, .75], decal: coat, slv: .90, slEnd: .86, shorts: [.09, .10, .12], sock: [.05, .05, .06], sl: .93, tap: -.12, pant: 1.0, shoes: ['black', 'black'], sockUp: .92, brow: [.09, .065, .05], browT: 1.3, hat: lens('#3b2a20', .044), hand: 1.12, eye: ['#5c7f8a', '#22404a'] } };
 const K = {}; export const P = (id) => (K[id] ||= new Kid(id, SPEC[id])); export const everyone = () => Object.values(K);
