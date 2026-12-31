@@ -10,3 +10,4 @@ __pycache__/
 *.blend
 logs/
 *.npz
+leo/node_modules

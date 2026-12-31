@@ -1,0 +1,2 @@
+import fs from 'node:fs'; import { open } from './serve.mjs'; const { pg, close } = await open('test.html', 1600, 900); fs.mkdirSync('stills', { recursive: true });
+for (const n of process.argv.slice(2)) { const t = Date.now(); const d = await pg.evaluate((n) => { window.shot(n); return document.getElementById('stage').toDataURL('image/png').split(',')[1]; }, n); fs.writeFileSync(`stills/${n.replace(':','_')}.png`, Buffer.from(d, 'base64')); console.log(n, Date.now() - t, 'ms'); } await close();
