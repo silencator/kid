@@ -1,7 +1,7 @@
 # pictures of shots side by side: python3 tools/sheet.py out.jpg [pos=.5 | .03,.5,.97] [from-to shot numbers] [--w=360] [--cols=6]
 import json, subprocess, sys, os, shutil; from PIL import Image, ImageDraw
 a = [x for x in sys.argv[1:] if not x.startswith('--')]; o = dict(x[2:].split('=') for x in sys.argv[1:] if x.startswith('--')); W = int(o.get('w', 360)); cols = int(o.get('cols', 6))
-subprocess.run(['node', 'render.mjs', '--cuts'], capture_output=True); c = [0] + json.load(open('out/cuts.json')); TOT = 84; e = c[1:] + [TOT]
+subprocess.run(['node', 'render.mjs', '--cuts'], capture_output=True); c = [0] + json.load(open('out/cuts.json')); TOT = 82.5; e = c[1:] + [TOT]
 pos = [float(x) for x in (a[1] if len(a) > 1 else '.5').split(',')]; r = a[2] if len(a) > 2 else f'1-{len(c)}'; ids = sorted({i for q in r.split(',') for i in range(int(q.split('-')[0]), int(q.split('-')[-1]) + 1)})
 T = [(i, round(c[i-1] + (e[i-1] - c[i-1]) * p, 3)) for i in ids for p in pos]; d = 'out/sheet_' + str(os.getpid()); N = 4
 ps = [subprocess.Popen(['node', 'render.mjs', '--stills=' + ','.join(str(t) for _, t in T[k::N]), '--out=' + d], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True) for k in range(N) if T[k::N]]
