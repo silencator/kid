@@ -32,6 +32,13 @@ Five seasons, ages 8, 12, 15, 18, 22, about 20 episodes each. The thread: an old
 **His name is Nino** (confirmed by the owner). It is on the tag inside the boot, drawn in `street.js`.
 Episode 1 is finished and the owner loved it ("insane"): it is the standard, match it or beat it.
 
+## Messi series (`leo/`, second series of this channel)
+Little Leo's life in 6 episodes, he is older in each one, and each must make sense alone. 1. Put him in (4 years old, `leo/`). 2. He stopped growing, the medicine. 3. The contract on a napkin. 4. First match for Barcelona. 5. The lost finals. 6. World Cup, he points at the sky for grandma.
+- Same rules, look, captions and number of shots as Nino (owner). Never mix the characters of the two series.
+- Everybody is in `leo/cast.js`: leo (long red and white shirt), leoc (his own clothes), leo10, gran, coach, oldc (the coach, old), team ma mb mc, other team ra rb rc big, doc. Places in `leo/pitch.js`: pitch, room, wall with the growing shadow, doctor.
+- `walk()` walks anybody on a curved line with feet that do not slide, `dribble()` moves the ball only when his LEFT foot touches it. `tools/big.sh out.jpg t1 t2` full-size looks, `bash tools/ck.sh 60 [from to]` glitch check.
+- Do not say his name in the title: the name is the surprise at the end.
+
 ## Work
 - Faces never switch in one frame: use `win()` / `E()` in `film.js`, never `u < x ? 'a' : 'b'`. After joining, run `tools/jumps.py` and look at every hit that is not a fast ball or foot.
 - Small fix after the render: `bash tools/patch.sh "9.267 10.6"` (seconds), then `python3 tools/assemble.py`.
