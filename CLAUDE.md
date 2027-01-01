@@ -28,12 +28,14 @@ Same quality and format as the owner's other channels. Keep the characters and s
 
 ## Series
 Five seasons, ages 8, 12, 15, 18, 22, about 20 episodes each. The thread: an old leather boot with his own name inside, older than his grandma.
-1. The Goalpost (`goalpost/`). 2. "He's wearing a dead man's shoe." (`shoe/`, script final, voice recorded) 3. "He just sold the only thing that made him special." 4. "He has ten minutes to become somebody else." 5. "He was finally picked first. That was the trap."
+1. The Goalpost (`goalpost/`). 2. "He's wearing a dead man's shoe." (`shoe/`, finished: 75 s, 84 shots) 3. "He just sold the only thing that made him special." 4. "He has ten minutes to become somebody else." 5. "He was finally picked first. That was the trap."
 **His name is Nino** (confirmed by the owner). It is on the tag inside the boot, drawn in `street.js`.
 **Nino wins with his eyes:** in every episode he notices a small thing nobody else sees (the foot in 1, the worn shoe in 2).
 **What episode 1 taught us on TikTok** (27.7K views in about a day): 32% watched all 84 s, average 31 s, so most of the others left in the first 6 seconds or so. Therefore: action by second 5, never a long recap, flashbacks of about one second spread through the story, and the end must make people ask what happens next.
 **Every video is longer than 1 minute** (owner, for TikTok), voice sped up as usual. Voice: ElevenLabs "Brady J - Banking Support Specialist", stability 50, similarity 75, v4.
 Episode 1 is finished and the owner loved it ("insane"): it is the standard, match it or beat it.
+
+**Where the story stands after episode 2:** Nino has the right boot (too big, three socks, worn on the OUTSIDE). It belonged to the old man's brother, also called Nino, who was buried in the other one. Last picture: a stranger in a black hood in the alley, no face, wears the left boot, foot on a ball. He also stands far behind Nino in the first picture. The captain was the goalpost this time, the old man's window is broken. The last two script lines were never recorded, the ending is pictures only.
 
 ## Messi series (`leo/`, second series of this channel)
 Little Leo's life in 6 episodes, he is older in each one, and each must make sense alone. 1. Put him in (4 years old, `leo/`). 2. He stopped growing, the medicine. 3. The contract on a napkin. 4. First match for Barcelona. 5. The lost finals. 6. World Cup, he points at the sky for grandma.
@@ -45,7 +47,10 @@ Little Leo's life in 6 episodes, he is older in each one, and each must make sen
 ## Work
 - Faces never switch in one frame: use `win()` / `E()` in `film.js`, never `u < x ? 'a' : 'b'`. After joining, run `tools/jumps.py` and look at every hit that is not a fast ball or foot.
 - Small fix after the render: `bash tools/patch.sh "9.267 10.6"` (seconds), then `python3 tools/assemble.py`.
-Start a new episode from a copy of `goalpost/`. `npm install` there, then:
+- New in `shoe/` (copy this folder for Nino episode 3, it has everything of `goalpost/` too): `P('nino').wear('boot'|'sock'|'old')`, old man `old`, hooded stranger `str`, big goalkeeper `gk`, the brothers `br1 br2`; `S.glass(seconds)` breaks the window; `kick(..., {cal})` moves the kicker so the shoe touches the ball exactly; `cpost()` captain as goalpost.
+- `node tools/touch.mjs from to` how far every shoe is from the ball (must come to about 0 at the kick, never clearly below). `node tools/boot.mjs from to` the same for the flying boot and the people. `node tools/look.mjs out.jpg file.js` quick test pictures.
+- Cameras: 9:16 is narrow. Three people side by side need about 3.5 m distance at fov 46. Look at every shot on a sheet before the fine checks.
+Start a new episode from a copy of `shoe/` (or `goalpost/`). `npm install` there, then:
 `python3 tools/sheet.py out/s.jpg .03,.97 1-20` pictures of shots | `python3 tools/slow.py out/s.jpg 52.2 53 .04` slow motion | `bash tools/ck.sh 60` glitch check | `python3 audio/mix.py && bash tools/master.sh` sound | `bash tools/render_final.sh`, `python3 tools/assemble.py`, `python3 tools/jumps.py` final file.
 - `film.js` = all shots. `kid.js` = body and movement. `street.js` = places and props. `assets/models.bin` = the sculpted parts (rebuild: `python py/models.py [names]`, needs numpy, scikit-image, fast-simplification).
 - Do not edit the js files while the final render runs.
