@@ -39,6 +39,6 @@ place('cheer', 56.05, 0, 2.3, -7, .03, .8); on('land', 56.5, -17, .25); on('land
 for t in (59.35, 59.95): on('scuff', t, -15, .35)
 on('leather', 64.5, -13, .8); on('cloth', 67.0, -19, .5); place('shimmer', 68.55, 0, 1.3, -19, .05, .5)
 # somebody is watching
-on('gasp', 71.85, -12, .6); place('omen', 72.22, 0, 2.05, -5, .04, .35); on('bounce', 72.5, -19, .3); on('leather', 73.5, -11, .6)
+on('gasp', 71.9, -17, .5); place('omen', 72.24, 0, 1.95, -11, .04, .35); on('bounce', 72.5, -19, .3); on('leather', 73.5, -16, .6)
 place('whoosh', 74.15, 0, .8, -9, .02, .2)
 finish()

@@ -1,13 +1,14 @@
-"""01_voice.mp3 -> voice.wav + words.json: faster (same pitch), every pause set, word times moved exactly with it."""
+"""01_voice.mp3 -> voice.wav + words.json: faster (same pitch), every pause set, word times moved exactly with it.
+Episode 2: the last two lines were joined afterwards, the first 241 words kept their old times (voice_old + new end at 71.07)."""
 import re, subprocess, json, os
 os.chdir(os.path.join(os.path.dirname(__file__),'..'))
-SRC,SPEED,GAP,END='audio/src/01_voice.mp3',1.2,.17,86.45
+SRC,SPEED,GAP,END='audio/src/01_voice.mp3',1.2,.17,90.75
 W=json.load(open('audio/words_src.json')); W=W if isinstance(W,list) else list(W.values())[0]
 W[15][1:]=[5.13,5.36]; W[233][1]=84.73                         # two times Whisper got wrong
 # the words on screen are the script's words, not what Whisper heard
 S=open('SCRIPT.md').read().split('(F) =')[1].split('\n\n',1)[1].split('## The ending')[0].replace('(F)','').split(); assert len(S)==len(W)
 # pause after word i, in finished seconds
-KEEP={5:.26,14:.42,16:.26,22:.34,24:.34,27:.26,34:.34,36:.16,40:.30,44:.40,46:.20,51:.34,55:.26,59:.14,61:.22,68:.50,70:.30,76:.24,80:.24,87:.46,90:.44,94:.30,99:.12,103:.34,105:.22,109:.38,114:.44,119:.30,126:.44,134:.34,139:.60,141:.36,147:.44,150:.32,152:.40,158:.50,163:.34,166:.24,169:.34,174:.30,176:.64,180:.40,183:.42,185:.62,190:.34,200:.40,205:.44,212:.52,218:.46,221:.44,227:.42,232:.48}; KEEP={k:v*.84 for k,v in KEEP.items()}
+KEEP={5:.26,14:.42,16:.26,22:.34,24:.34,27:.26,34:.34,36:.16,40:.30,44:.40,46:.20,51:.34,55:.26,59:.14,61:.22,68:.50,70:.30,76:.24,80:.24,87:.46,90:.44,94:.30,99:.12,103:.34,105:.22,109:.38,114:.44,119:.30,126:.44,134:.34,139:.60,141:.36,147:.44,150:.32,152:.40,158:.50,163:.34,166:.24,169:.34,174:.30,176:.64,180:.40,183:.42,185:.62,190:.34,200:.40,205:.44,212:.52,218:.46,221:.44,227:.42,232:.48,240:.38,245:.46}; KEEP={k:v*.84 for k,v in KEEP.items()}
 log=subprocess.run(['ffmpeg','-hide_banner','-i',SRC,'-af','silencedetect=-38dB:d=0.08','-f','null','-'],capture_output=True,text=True).stderr
 st=[float(x) for x in re.findall(r'silence_start: ([\d.]+)',log)];en=[float(x) for x in re.findall(r'silence_end: ([\d.]+)',log)]
 parts=[];a=0.;used=set()

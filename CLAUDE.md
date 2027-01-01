@@ -35,7 +35,7 @@ Five seasons, ages 8, 12, 15, 18, 22, about 20 episodes each. The thread: an old
 **Every video is longer than 1 minute** (owner, for TikTok), voice sped up as usual. Voice: ElevenLabs "Brady J - Banking Support Specialist", stability 50, similarity 75, v4.
 Episode 1 is finished and the owner loved it ("insane"): it is the standard, match it or beat it.
 
-**Where the story stands after episode 2:** Nino has the right boot (too big, three socks, worn on the OUTSIDE). It belonged to the old man's brother, also called Nino, who was buried in the other one. Last picture: a stranger in a black hood in the alley, no face, wears the left boot, foot on a ball. He also stands far behind Nino in the first picture. The captain was the goalpost this time, the old man's window is broken. The last two script lines were never recorded, the ending is pictures only.
+**Where the story stands after episode 2:** Nino has the right boot (too big, three socks, worn on the OUTSIDE). It belonged to the old man's brother, also called Nino, who was buried in the other one. Last picture: a stranger in a black hood in the alley, no face, wears the left boot, foot on a ball. He also stands far behind Nino in the first picture. The captain was the goalpost this time, the old man's window is broken. The last two script lines were recorded later and joined to the voice.
 
 ## Messi series (`leo/`, second series of this channel)
 Little Leo's life in 6 episodes, he is older in each one, and each must make sense alone. 1. Put him in (4 years old, `leo/`). 2. He stopped growing, the medicine. 3. The contract on a napkin. 4. First match for Barcelona. 5. The lost finals. 6. World Cup, he points at the sky for grandma.

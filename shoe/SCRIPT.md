@@ -49,10 +49,11 @@ Nino shows him the name inside.
 The old man shakes his head.
 "That was my brother's name."
 "And we buried him in the other one."
+Nino looks across the street.
+"Then why is he wearing it?"
 
-## The ending (no voice)
-Two more lines were planned: Nino looks across the street. "Then why is he wearing it?" They are NOT in the recording. Tell it with pictures, about 2 to 3 seconds after the last word: Nino's eyes move, he looks across the street, and there, in the shadow, stands a boy we have never seen, one foot on a ball. He wears the OTHER shoe. Show the shoe clearly (same old leather, the other foot), never his face. Then the loop into the first picture.
-If the owner sends the two lines as an extra voice file, put them there.
+## The ending (spoken, recorded later)
+The last two lines were recorded as an extra and joined to the voice. "Nino looks across the street": his eyes and then his head turn. Then the boy we have never seen, in the shadow, one foot on a ball. By "wearing it?" the OTHER shoe is big in the picture (same old leather, the other foot), never his face. A small pause before "Then why". After "it?" fast into the loop, so the line runs straight into "He's wearing a dead man's shoe".
 
 ## What must be true in the picture
 - The shoe is the boot from episode 1, same model, same NINO tag. One boot only: his other foot has his old shoe with the hole. Nino is right-footed here, so it is the RIGHT boot; the stranger has the LEFT one.
