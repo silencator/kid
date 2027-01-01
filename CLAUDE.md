@@ -35,6 +35,8 @@ Five seasons, ages 8, 12, 15, 18, 22, about 20 episodes each. The thread: an old
 **Every video is longer than 1 minute** (owner, for TikTok), voice sped up as usual. Voice: ElevenLabs "Brady J - Banking Support Specialist", stability 50, similarity 75, v4.
 Episode 1 is finished and the owner loved it ("insane"): it is the standard, match it or beat it.
 
+**Move fast, out of the street** (owner, after episode 2): soon Nino plays on real green pitches, with dribbling and real match action. Do not get stuck in the small street with free kicks.
+
 **Where the story stands after episode 2:** Nino has the right boot (too big, three socks, worn on the OUTSIDE). It belonged to the old man's brother, also called Nino, who was buried in the other one. Last picture: a stranger in a black hood in the alley, no face, wears the left boot, foot on a ball. He also stands far behind Nino in the first picture. The captain was the goalpost this time, the old man's window is broken. The last two script lines were recorded later and joined to the voice.
 
 ## Messi series (`leo/`, second series of this channel)
