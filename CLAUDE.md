@@ -28,8 +28,11 @@ Same quality and format as the owner's other channels. Keep the characters and s
 
 ## Series
 Five seasons, ages 8, 12, 15, 18, 22, about 20 episodes each. The thread: an old leather boot with his own name inside, older than his grandma.
-1. The Goalpost (`goalpost/`). 2. "He's wearing a dead man's shoe." 3. "He just sold the only thing that made him special." 4. "He has ten minutes to become somebody else." 5. "He was finally picked first. That was the trap."
+1. The Goalpost (`goalpost/`). 2. "He's wearing a dead man's shoe." (`shoe/`, script final, voice recorded) 3. "He just sold the only thing that made him special." 4. "He has ten minutes to become somebody else." 5. "He was finally picked first. That was the trap."
 **His name is Nino** (confirmed by the owner). It is on the tag inside the boot, drawn in `street.js`.
+**Nino wins with his eyes:** in every episode he notices a small thing nobody else sees (the foot in 1, the worn shoe in 2).
+**What episode 1 taught us on TikTok** (27.7K views in about a day): 32% watched all 84 s, average 31 s, so most of the others left in the first 6 seconds or so. Therefore: action by second 5, never a long recap, flashbacks of about one second spread through the story, and the end must make people ask what happens next.
+**Every video is longer than 1 minute** (owner, for TikTok), voice sped up as usual. Voice: ElevenLabs "Brady J - Banking Support Specialist", stability 50, similarity 75, v4.
 Episode 1 is finished and the owner loved it ("insane"): it is the standard, match it or beat it.
 
 ## Messi series (`leo/`, second series of this channel)
