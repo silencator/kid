@@ -46,6 +46,13 @@ Episode 1 is finished and the owner loved it ("insane"): it is the standard, mat
 
 **Where the story stands after episode 2:** Nino has the right boot (too big, three socks, worn on the OUTSIDE). It belonged to the old man's brother, also called Nino, who was buried in the other one. Last picture: a stranger in a black hood in the alley, no face, wears the left boot, foot on a ball. He also stands far behind Nino in the first picture. The captain was the goalpost this time, the old man's window is broken. The last two script lines were recorded later and joined to the voice.
 
+## New look from episode 5 on: INK STYLE (`ink/`, the owner loves it: "10 times more")
+- Looks 2D: flat bright colours, thin black ink lines, one hard shadow, calm poster-like shots. It is 3D underneath, all in code. Episodes 1 to 4 keep the old look.
+- **New Nino** (replaces "never change him" from episode 5 on): still 8, but fit, cold and nonchalant, sleepy eyes, new fresh haircut, a cool kid. The owner makes the character sheet: wait for it. Suggested details, not confirmed yet: two taped fingers on the left hand with a teal line, a cut in the left eyebrow, one new white boot and one old worn boot.
+- Story idea for episode 5 (owner): he picked his team, sees how the other players look and gets his own new style.
+- `ink/engine.js` = lines, shadow, glow, `Loft` skins, `mesh` from an sdf. `people.js` = `man({colours, hair, n})` with `.pose({root, yaw, lean, feet, arms, head})`. `world.js` = pitch by the sea, goal, net, ball, bird. `film.js` = the 10 s test. `bash sheet.sh out/s.jpg 1,2,3` pictures, `bash render.sh` film (720p, 75 s for 300 frames), `?style=big` = 1080x1920 (`--style=big`).
+- To improve: round shoulders in close-ups, knees of the waiting goalkeeper, a faster run, more life in the background.
+
 ## Messi series (`leo/`, second series of this channel)
 Little Leo's life in 6 episodes, he is older in each one, and each must make sense alone. 1. Put him in (4 years old, `leo/`). 2. He stopped growing, the medicine. 3. The contract on a napkin. 4. First match for Barcelona. 5. The lost finals. 6. World Cup, he points at the sky for grandma.
 - Same rules, look, captions and number of shots as Nino (owner). Never mix the characters of the two series.
