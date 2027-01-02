@@ -37,6 +37,11 @@ Episode 1 is finished and the owner loved it ("insane"): it is the standard, mat
 
 **Move fast, out of the street** (owner, after episode 2): soon Nino plays on real green pitches, with dribbling and real match action. Do not get stuck in the small street with free kicks.
 
+**Broadcast camera from episode 4 on** (owner's idea): in some moments use a high side camera like TV football that follows the play, 5 to 6 seconds, 10 at most, with Nino dribbling past people and shooting. Then back to the close, fast cuts.
+**The owner wants many comments:** the end must leave a question people argue about, plus a pinned comment that asks it.
+
+**Where the story stands after episode 3** (`match/`, 73.5 s, 88 shots, "He sold his magic shoe this morning"): Nino sold the right boot for the rent to the hooded boy, who already had the left one. First match on real grass, Nino barefoot, 2:1. He noticed that the boots are too big and cannot stop, so he stops the ball and the boy flies out of them. The man with the notebook wrote down ONE name, never shown. The hooded boy has no name yet: dark fringe, grey-blue eyes, his hood is down now. The boots are his grandpa's, flat cap and moustache, alive at the fence. The old man of episode 2 goes white: that is his brother, the one they buried. Open questions: whose name, who is in the grave, and who owns the boots now.
+
 **Where the story stands after episode 2:** Nino has the right boot (too big, three socks, worn on the OUTSIDE). It belonged to the old man's brother, also called Nino, who was buried in the other one. Last picture: a stranger in a black hood in the alley, no face, wears the left boot, foot on a ball. He also stands far behind Nino in the first picture. The captain was the goalpost this time, the old man's window is broken. The last two script lines were recorded later and joined to the voice.
 
 ## Messi series (`leo/`, second series of this channel)
@@ -52,7 +57,10 @@ Little Leo's life in 6 episodes, he is older in each one, and each must make sen
 - New in `shoe/` (copy this folder for Nino episode 3, it has everything of `goalpost/` too): `P('nino').wear('boot'|'sock'|'old')`, old man `old`, hooded stranger `str`, big goalkeeper `gk`, the brothers `br1 br2`; `S.glass(seconds)` breaks the window; `kick(..., {cal})` moves the kicker so the shoe touches the ball exactly; `cpost()` captain as goalpost.
 - `node tools/touch.mjs from to` how far every shoe is from the ball (must come to about 0 at the kick, never clearly below). `node tools/boot.mjs from to` the same for the flying boot and the people. `node tools/look.mjs out.jpg file.js` quick test pictures.
 - Cameras: 9:16 is narrow. Three people side by side need about 3.5 m distance at fov 46. Look at every shot on a sheet before the fine checks.
-Start a new episode from a copy of `shoe/` (or `goalpost/`). `npm install` there, then:
+- New in `match/` (copy THIS folder for Nino episode 4, it has everything of `shoe/` too): `green.js` = the real pitch (goals at z 0 and 22, side lines x -6 and 6, fence x -7.6, `S.net`, `S.score2(a,b)`, grass blades that follow the camera with `S.grassAt`), Nino's door at night, money, notebook `S.page`. `cast.js`: `P('nino').wear('bare')`, hooded boy `str` with `hood(1|0)` and `wear('one'|'both'|'socks')`, `gpa` grandpa, `sct` man with the notebook, `fa fb fc fd` people at the fence. `film.js`: `walk dribble sole runBrake skid sit crowd scout ready`.
+- Never run two `ck.sh` at the same time in one folder: they delete each other's files. Look for "parts done: N/N" at the end.
+- Render time: about one hour for 74 s on the 4-core machine with the grass.
+Start a new episode from a copy of `match/` (or `shoe/`). `npm install` there, then:
 `python3 tools/sheet.py out/s.jpg .03,.97 1-20` pictures of shots | `python3 tools/slow.py out/s.jpg 52.2 53 .04` slow motion | `bash tools/ck.sh 60` glitch check | `python3 audio/mix.py && bash tools/master.sh` sound | `bash tools/render_final.sh`, `python3 tools/assemble.py`, `python3 tools/jumps.py` final file.
 - `film.js` = all shots. `kid.js` = body and movement. `street.js` = places and props. `assets/models.bin` = the sculpted parts (rebuild: `python py/models.py [names]`, needs numpy, scikit-image, fast-simplification).
 - Do not edit the js files while the final render runs.

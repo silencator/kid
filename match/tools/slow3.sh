@@ -1,0 +1,3 @@
+#!/bin/bash
+# slow motion strips one after another: tools/slow3.sh name from to step ...
+while [ $# -ge 4 ]; do timeout 100 python3 tools/slow.py out/$1.jpg $2 $3 $4 9 220; shift 4; done
