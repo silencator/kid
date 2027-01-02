@@ -8,7 +8,7 @@
 <canvas id="stage" width="1080" height="1920"></canvas>
 <script type="module">
 // Open this page in a browser to scrub the film: ?t=2.5 shows one frame, ?play=1 plays it (preview quality).
-const film = await import('./film.js');
+const film = await import(`./${new URLSearchParams(location.search).get('move') || 'film'}.js`);
 window.__ready = true;
 const q = new URLSearchParams(location.search);
 if (!q.has('render')) {

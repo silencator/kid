@@ -52,7 +52,10 @@ Episode 1 is finished and the owner loved it ("insane"): it is the standard, mat
 - Story idea for episode 5 (owner): he picked his team, sees how the other players look and gets his own new style.
 - `ink/engine.js` = lines, shadow, glow, `Loft` skins, `mesh` from an sdf. `people.js` = `man({colours, hair, n})` with `.pose({root, yaw, lean, feet, arms, head})`. `world.js` = pitch by the sea, goal, net, ball, bird. `film.js` = the 10 s test. `bash sheet.sh out/s.jpg 1,2,3` pictures, `bash render.sh` film (720p, 75 s for 300 frames), `?style=big` = 1080x1920 (`--style=big`).
 - **Captions in ink style: Dela Gothic One** (owner picked it, npm `@fontsource/dela-gothic-one`), lower case, white `#fffdf2` with a thick ink line `#0d1a22`, one yellow word `#ffd21f`.
-- `--style=1440x1080` (or any size) sets the format of the picture. The owner thinks about 4:3 or 3:4, not decided yet.
+- **Format from episode 5 on: 4:3, 1440x1080** (owner), captions small (about 4.6% of the height), **camera angles like in a film** (low on the grass, hands, eyes, over the shoulder of a defender, through the net).
+- New Nino is built: `nino.js`, `nino()` with `.pose({root, yaw, feet, arms, head, look, smile 0-1, open, blink, brow})`, `look.js` shows him from all sides (`--move=look`). `film2.js` = 10 s test the owner asked for. `bash render2.sh film2 1440x1080` renders it in 4 parts (about 2 minutes), `python3 mix2.py` the sound.
+- Episode 5 story (script agreed in the chat, the club name comes from the votes): he signs as the old Nino in the old look, they laugh, he walks through the gym door and the world becomes ink style, three months of training, he is the fastest, one white and one red boot, a shirt without a number: 7, 10 or 12? We do not show which one he takes.
+- Check next time: the shadow on the red boot changes a little while he stands.
 - The owner's character sheet of the new Nino is here: short black buzz cut with a fade, teal shirt 12, long teal sleeve and two taped fingers on the left arm, white band on the right wrist, RED boot and high sock on the right foot, WHITE boot and low sock on the left foot. The side view of the sheet has the boots swapped, the front view is right.
 - To improve: round shoulders in close-ups, knees of the waiting goalkeeper, a faster run, more life in the background.
 
