@@ -12,3 +12,4 @@ logs/
 *.npz
 leo/node_modules
 clubs/node_modules
+ink/node_modules
