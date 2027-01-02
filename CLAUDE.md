@@ -27,7 +27,7 @@ Same quality and format as the owner's other channels. Keep the characters and s
 - He gets older over the series but stays a bit heavy: fat but crazy good.
 
 ## Series
-Five seasons, ages 8, 12, 15, 18, 22, about 20 episodes each. The thread: an old leather boot with his own name inside, older than his grandma.
+Five seasons, ages 8, 12, 15, 18, 22, about 20 episodes each. (Suggested to the owner, not decided yet: shorter seasons, 10 + 12 + 12 + 12 + 14 = about 60, Nino turns 12 after episode 10.) The thread: an old leather boot with his own name inside, older than his grandma.
 1. The Goalpost (`goalpost/`). 2. "He's wearing a dead man's shoe." (`shoe/`, finished: 75 s, 84 shots) 3. "He just sold the only thing that made him special." 4. "He has ten minutes to become somebody else." 5. "He was finally picked first. That was the trap."
 **His name is Nino** (confirmed by the owner). It is on the tag inside the boot, drawn in `street.js`.
 **Nino wins with his eyes:** in every episode he notices a small thing nobody else sees (the foot in 1, the worn shoe in 2).
