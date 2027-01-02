@@ -30,7 +30,7 @@ page.on('console', (m) => { if (['error', 'warning', 'warn'].includes(m.type()))
 page.on('pageerror', (e) => { console.log('[pageerror]', e.stack); process.exit(1); });
 page.on('response', (r) => { if (r.status() >= 400) console.log('[missing]', r.url()); });
 await page.goto(`http://127.0.0.1:${port}/index.html?render=1${args.style ? `&style=${args.style}` : ''}${args.move ? `&move=${args.move}` : ''}${args.font ? `&font=${args.font}` : ''}${args.msaa !== undefined ? `&msaa=${args.msaa}` : ''}`, { waitUntil: 'load' });   // --style=<name> (styles.js)
-await page.waitForFunction('window.__ready === true', { timeout: 45000 });
+await page.waitForFunction('window.__ready === true', { timeout: 100000 });
 
 const gpu = await page.evaluate(() => { const gl = document.createElement('canvas').getContext('webgl2'); const x = gl && gl.getExtension('WEBGL_debug_renderer_info'); return x ? gl.getParameter(x.UNMASKED_RENDERER_WEBGL) : 'unknown'; });
 console.log('GPU:', gpu, /swiftshader|llvmpipe|software/i.test(gpu) ? '<- software rendering: it works, but slowly. Use --n=4 for previews.' : '');
