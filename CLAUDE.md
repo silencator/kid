@@ -51,6 +51,9 @@ Episode 1 is finished and the owner loved it ("insane"): it is the standard, mat
 - **New Nino** (replaces "never change him" from episode 5 on): still 8, but fit, cold and nonchalant, sleepy eyes, new fresh haircut, a cool kid. The owner makes the character sheet: wait for it. Suggested details, not confirmed yet: two taped fingers on the left hand with a teal line, a cut in the left eyebrow, one new white boot and one old worn boot.
 - Story idea for episode 5 (owner): he picked his team, sees how the other players look and gets his own new style.
 - `ink/engine.js` = lines, shadow, glow, `Loft` skins, `mesh` from an sdf. `people.js` = `man({colours, hair, n})` with `.pose({root, yaw, lean, feet, arms, head})`. `world.js` = pitch by the sea, goal, net, ball, bird. `film.js` = the 10 s test. `bash sheet.sh out/s.jpg 1,2,3` pictures, `bash render.sh` film (720p, 75 s for 300 frames), `?style=big` = 1080x1920 (`--style=big`).
+- **Captions in ink style: Dela Gothic One** (owner picked it, npm `@fontsource/dela-gothic-one`), lower case, white `#fffdf2` with a thick ink line `#0d1a22`, one yellow word `#ffd21f`.
+- `--style=1440x1080` (or any size) sets the format of the picture. The owner thinks about 4:3 or 3:4, not decided yet.
+- The owner's character sheet of the new Nino is here: short black buzz cut with a fade, teal shirt 12, long teal sleeve and two taped fingers on the left arm, white band on the right wrist, RED boot and high sock on the right foot, WHITE boot and low sock on the left foot. The side view of the sheet has the boots swapped, the front view is right.
 - To improve: round shoulders in close-ups, knees of the waiting goalkeeper, a faster run, more life in the background.
 
 ## Messi series (`leo/`, second series of this channel)
