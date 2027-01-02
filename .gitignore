@@ -11,3 +11,4 @@ __pycache__/
 logs/
 *.npz
 leo/node_modules
+clubs/node_modules

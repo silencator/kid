@@ -1,0 +1,9 @@
+// Which shots do the boot-under-the-shirt push and the side stripe touch?   node tools/touched.mjs from to
+import { open } from './serve.mjs'; const [A, B] = process.argv.slice(2).map(Number); const { pg, close } = await open('index.html?render=1');
+const out = await pg.evaluate(async (A, B) => { for (const k of ['drawElements', 'drawArrays', 'drawElementsInstanced', 'drawArraysInstanced']) WebGL2RenderingContext.prototype[k] = () => {};
+  const { everyone } = await import('./cast.js'), T = await import('three'), cuts = [0, ...window.__cuts], R = {}; let cam = null; const cg = T.WebGLRenderer.prototype; const P = T.Matrix4.prototype;
+  const all = everyone(); let cur = null; const o0 = T.PerspectiveCamera.prototype.updateProjectionMatrix; void cg; void P; void o0; cam = window.__cam || window.camera;
+  for (const p of all) { const s0 = p.drape.set.bind(p.drape); p.drape.set = (b) => { const n = b.filter((x) => x[3] !== .008); s0(n); const o = p.drape.D.slice(); s0(b); let m = 0; for (let i = 0; i < o.length; i++) m = Math.max(m, Math.abs(p.drape.D[i] - o[i])); p.__m = m; }; }
+  for (let i = Math.round(A * 15); i < B * 15; i++) { const t = i / 15; window.renderAt(t); const s = cuts.findLastIndex((c) => t >= c - 1e-6) + 1, r = R[s] = R[s] || { foot: 0, band: 0, who: '' };
+    for (const p of all) if (p.root.visible) { if (p.__m > .001 && p.__m > r.foot) r.foot = +p.__m.toFixed(3); if (p.s.round) { const v = p.chest.localToWorld(new T.Vector3(0, .02, 0)); let px = 1; if (cam) { const d = v.distanceTo(cam.getWorldPosition(new T.Vector3())); const q = v.clone().project(cam); px = Math.abs(q.x) < 1.6 && Math.abs(q.y) < 1.4 && q.z < 1 ? 1920 * .5 * cam.projectionMatrix.elements[5] * .1 * p.sc / d : 0; } if (px > r.band) { r.band = Math.round(px); r.who = p.id; } } } }
+  return { R, cam: !!cam }; }, A, B); console.log(JSON.stringify(out)); await close(); process.exit(0);
